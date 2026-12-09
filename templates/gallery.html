@@ -4,17 +4,19 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Travel Gallery</title>
-    <link rel="stylesheet" href="CSS/gallery.css" />
+    <link rel="stylesheet" href="{{ url_for('static', filename='CSS/gallery.css') }}">
   </head>
+
   <body>
     <!-- Navigation -->
     <nav>
       <div class="logo">Wanderlust Travels</div>
       <ul>
-        <li><a href="index.html">Home</a></li>
-        <li><a href="destinations.html">Destinations</a></li>
-        <li><a href="gallery.html" class="active">Gallery</a></li>
-        <li><a href="contact.html">Contact</a></li>
+        <li><a href="{{ url_for('main.home') }}">Home</a></li>
+        <li><a href="{{ url_for('main.destinations') }}">Destinations</a></li>
+        <li><a href="{{ url_for('main.gallery') }}" class="active">Gallery</a></li>
+        <li><a href="{{ url_for('main.packages') }}">Packages</a></li>
+        <li><a href="{{ url_for('main.contact') }}">Contact</a></li>
       </ul>
     </nav>
 
@@ -60,7 +62,7 @@
         onclick="openLightbox(this)"
       >
         <img
-          src="images/jaipur.jpg"
+          src="{{ url_for('static', filename='images/Jaipur.jpg') }}"
           onerror="
             this.src =
               'https://images.unsplash.com/photo-1477587458883-47145ed94245?auto=format&fit=crop&w=800&q=80'
@@ -76,7 +78,7 @@
         onclick="openLightbox(this)"
       >
         <img
-          src="images/manali.jpg"
+          src="{{ url_for('static', filename='images/Manali.jpg') }}"
           onerror="
             this.src =
               'https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?auto=format&fit=crop&w=800&q=80'
@@ -92,7 +94,7 @@
         onclick="openLightbox(this)"
       >
         <img
-          src="images/kerala.jpg"
+          src="{{ url_for('static', filename='images/Kerala.jpg') }}"
           onerror="
             this.src =
               'https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?auto=format&fit=crop&w=800&q=80'
