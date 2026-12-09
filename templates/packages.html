@@ -1,27 +1,31 @@
-c<!doctype html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Travel Packages - Explore the World</title>
-    <link rel="stylesheet" href="CSS/packages.css" />
+    <link rel="stylesheet" href="{{ url_for('static', filename='CSS/packages.css') }}">
   </head>
+
   <body bgcolor="lightblue" text="black" link="navy" vlink="navy">
     <font face="Arial">
       <header>
         <h1 align="center"><font color="navy">Explore the World</font></h1>
+
         <nav align="center">
-          <a href="index.html">Home</a> |
-          <a href="destinations.html">Destinations</a> |
-          <a href="gallery.html">Gallery</a> |
-          <a href="packages.html">Packages</a> |
-          <a href="contact.html">Contact</a>
+          <a href="{{ url_for('main.home') }}">Home</a> |
+          <a href="{{ url_for('main.destinations') }}">Destinations</a> |
+          <a href="{{ url_for('main.gallery') }}">Gallery</a> |
+          <a href="{{ url_for('main.packages') }}">Packages</a> |
+          <a href="{{ url_for('main.contact') }}">Contact</a>
         </nav>
+
         <hr />
       </header>
 
       <main>
         <h2 align="center"><font color="navy">Travel Packages</font></h2>
+
         <p align="center">
           Choose from our popular travel packages across India. Prices are
           approximate and may vary by season.
@@ -44,6 +48,7 @@ c<!doctype html>
         <p>Visit grand forts, palaces, desert safaris and vibrant markets.</p>
 
         <h3><font color="navy">Package Details</font></h3>
+
         <table
           border="1"
           cellpadding="8"
@@ -54,6 +59,7 @@ c<!doctype html>
           <caption>
             <b>Package Comparison</b>
           </caption>
+
           <tr bgcolor="lightgrey">
             <th>Package</th>
             <th>Destination</th>
@@ -61,6 +67,7 @@ c<!doctype html>
             <th>Approximate Price (INR)</th>
             <th>Package Details</th>
           </tr>
+
           <tr>
             <td>Goa Beach Holiday</td>
             <td>Goa</td>
@@ -68,6 +75,7 @@ c<!doctype html>
             <td>&#8377;18,000</td>
             <td>Beach resort, sightseeing tour, water sports, breakfast</td>
           </tr>
+
           <tr>
             <td>Kerala Backwaters</td>
             <td>Alleppey and Munnar, Kerala</td>
@@ -75,6 +83,7 @@ c<!doctype html>
             <td>&#8377;25,000</td>
             <td>Houseboat stay, tea garden visit, hotel, breakfast</td>
           </tr>
+
           <tr>
             <td>Manali Mountain Adventure</td>
             <td>Manali, Himachal Pradesh</td>
@@ -84,6 +93,7 @@ c<!doctype html>
               Mountain hotel, Solang Valley visit, river rafting, breakfast
             </td>
           </tr>
+
           <tr>
             <td>Rajasthan Royal Tour</td>
             <td>Jaipur and Udaipur, Rajasthan</td>
